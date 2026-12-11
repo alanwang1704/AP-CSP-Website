@@ -90,14 +90,14 @@
         window.addEventListener('load', showProject);
         window.addEventListener('hashchange', showProject);
 
-        // 2. Logic to make the iframe go full screen
+   
         function openFullscreen(frameId) {
             let elem = document.getElementById(frameId);
             if (elem.requestFullscreen) {
                 elem.requestFullscreen();
-            } else if (elem.webkitRequestFullscreen) { /* Safari */
+            } else if (elem.webkitRequestFullscreen) { 
                 elem.webkitRequestFullscreen();
-            } else if (elem.msRequestFullscreen) { /* IE11 */
+            } else if (elem.msRequestFullscreen) { 
                 elem.msRequestFullscreen();
             }
         }
