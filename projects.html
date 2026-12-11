@@ -1,0 +1,97 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>projects.html</title>
+	<link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+	<div class="header">
+        <h1>My AP CSP Projects</h1>
+		<p>Click on a Project to View and Play It</p>
+    </div>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#save-the-dog">Save the Dog</a></li>
+            <li><a href="#nba-players">Top 3 NBA Players</a></li>
+            <li><a href="#star-wars">Star Wars</a></li>
+            <li><a href="#color-sleuth">Color Sleuth</a></li>
+            <li><a href="#wnba-player">Your WNBA Player</a></li>
+            <li><a href="#weather-today">Weather Today</a></li>
+            <li><a href="#nba-dataset">NBA Team Dataset App</a></li>
+        </ul>
+    </nav>
+    
+    <div class="content">
+        
+        <div id="save-the-dog" class="project-section">
+            <h2>Save the Dog</h2>
+            <iframe src="https://scratch.mit.edu/projects/1368639137/embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+        </div>
+        
+        <div id="nba-players" class="project-section">
+            <h2>Top 3 NBA Players</h2>
+            <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/4893670c-37c1-4074-9fa0-c9c74f0178e4/embed"></iframe>
+        </div>
+        
+        <div id="star-wars" class="project-section">
+            <h2>Star Wars</h2>
+            <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/f67af150-4d58-4897-b5ac-d95d29b719e7/embed"></iframe>
+        </div>
+        
+        <div id="color-sleuth" class="project-section">
+            <h2>Color Sleuth</h2>
+            <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/d87e6d8a-437c-4671-8f38-8f750b0618e9/embed"></iframe>
+        </div>
+        
+        <div id="wnba-player" class="project-section">
+            <h2>Your WNBA Player</h2>
+            <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/45adb968-31ab-47ae-be93-17432d252bba/embed"></iframe>
+        </div>
+        
+        <div id="weather-today" class="project-section">
+            <h2>Weather Today</h2>
+            <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/1c125b56-0dda-47c6-a94a-48022b457359/embed"></iframe>
+        </div>
+        
+        <div id="nba-dataset" class="project-section">
+            <h2>NBA Team Dataset App</h2>
+            <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/f6adcad1-3431-47c6-9bcc-3121ffb3d2c1/embed"></iframe>
+        </div>
+
+    </div>
+
+
+    <script>
+        function showProject() {
+  
+            let hash = window.location.hash;
+            
+         
+            if (!hash) {
+                hash = "#save-the-dog";
+            }
+
+
+            let allProjects = document.querySelectorAll('.project-section');
+            for (let i = 0; i < allProjects.length; i++) {
+                allProjects[i].style.display = 'none';
+            }
+
+          
+            let selectedProject = document.querySelector(hash);
+            if (selectedProject) {
+                selectedProject.style.display = 'flex';
+            }
+        }
+
+
+        window.addEventListener('load', showProject);
+        
+        window.addEventListener('hashchange', showProject);
+    </script>
+</body>
+</html>
